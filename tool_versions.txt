@@ -1,0 +1,5 @@
+# Tool versions used for the tutorial and its measured results.
+Vitis HLS: 2025.2 (Vitis Unified IDE)
+Vivado: 2025.2
+Target FPGA: xcku040-ffva1156-2-e (Kintex UltraScale)
+Board: AMD KCU105 Evaluation Kit (board part xilinx.com:kcu105:part0:1.7)

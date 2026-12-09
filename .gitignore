@@ -1,0 +1,12 @@
+# Generated: everything can be rebuilt from the sources and scripts
+hls/fir_hls/
+vivado/build/
+compare/*.rpt
+compare/.Xil/
+proof/proof
+proof/capture.csv
+*.log
+*.jou
+*.str
+.Xil/
+clockInfo.txt
